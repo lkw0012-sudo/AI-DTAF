@@ -1,6 +1,0 @@
-{
-  "version": 1,
-  "minimum_records": 1,
-  "required_fields": ["data_element", "data_vessel", "data_format", "storage_location", "actors"],
-  "description": "DTAFAI evidence-completeness rules, not a DEMA scoring model. Accepted activity evidence with complete fields, known handling, and no row warnings is Supported Evidence. Other mapped evidence is Partial Evidence. Neither status proves capability readiness. Unmapped capabilities have Insufficient Evidence."
-}
