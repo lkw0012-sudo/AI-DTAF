@@ -1,0 +1,4129 @@
+{
+  "DS.AI": {
+    "gate": {
+      "cap_id": "DS.AI",
+      "cap_name": "Data Acquisition & Ingestion",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.AI",
+        "cap_name": "Data Acquisition & Ingestion",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.AI",
+        "cap_name": "Data Acquisition & Ingestion",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.AI",
+        "cap_name": "Data Acquisition & Ingestion",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "DS.SG": {
+    "gate": {
+      "cap_id": "DS.SG",
+      "cap_name": "Synthetic Data Generation",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.SG",
+        "cap_name": "Synthetic Data Generation",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.SG",
+        "cap_name": "Synthetic Data Generation",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.SG",
+        "cap_name": "Synthetic Data Generation",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "IR.ET": {
+    "gate": {
+      "cap_id": "IR.ET",
+      "cap_name": "Enterprise System Integration",
+      "priority": "E",
+      "prerequisites": [
+        "You have credentials/export/API access to the target system",
+        "You can map identifiers between systems (job IDs, part numbers, machine IDs)",
+        "Policy/security allows the integration in production",
+        "You can test the integration with a small sample transaction or data extract"
+      ],
+      "hard_gates": [
+        0,
+        1
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IR.ET",
+        "cap_name": "Enterprise System Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "cap_id": "IR.ET",
+        "cap_name": "Enterprise System Integration",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IR.ET",
+        "cap_name": "Enterprise System Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1
+        ]
+      }
+    ]
+  },
+  "IC.SR": {
+    "gate": {
+      "cap_id": "IC.SR",
+      "cap_name": "Search",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.SR",
+        "cap_name": "Search",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.SR",
+        "cap_name": "Search",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.SR",
+        "cap_name": "Search",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.PR": {
+    "gate": {
+      "cap_id": "IC.PR",
+      "cap_name": "Prediction",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.PR",
+        "cap_name": "Prediction",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.PR",
+        "cap_name": "Prediction",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.PR",
+        "cap_name": "Prediction",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.BV": {
+    "gate": {
+      "cap_id": "UX.BV",
+      "cap_name": "Basic Visualization",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.BV",
+        "cap_name": "Basic Visualization",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.BV",
+        "cap_name": "Basic Visualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.BV",
+        "cap_name": "Basic Visualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.DB": {
+    "gate": {
+      "cap_id": "UX.DB",
+      "cap_name": "Dashboards",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.DB",
+        "cap_name": "Dashboards",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.DB",
+        "cap_name": "Dashboards",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.DB",
+        "cap_name": "Dashboards",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "DS.ST": {
+    "gate": {
+      "cap_id": "DS.ST",
+      "cap_name": "Data Streaming",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.ST",
+        "cap_name": "Data Streaming",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.ST",
+        "cap_name": "Data Streaming",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.ST",
+        "cap_name": "Data Streaming",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "DS.ON": {
+    "gate": {
+      "cap_id": "DS.ON",
+      "cap_name": "Ontology Management",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.ON",
+        "cap_name": "Ontology Management",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.ON",
+        "cap_name": "Ontology Management",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.ON",
+        "cap_name": "Ontology Management",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "IR.EG": {
+    "gate": {
+      "cap_id": "IR.EG",
+      "cap_name": "Eng. System Integration",
+      "priority": "E",
+      "prerequisites": [
+        "You have credentials/export/API access to the target system",
+        "You can map identifiers between systems (job IDs, part numbers, machine IDs)",
+        "Policy/security allows the integration in production",
+        "You can test the integration with a small sample transaction or data extract"
+      ],
+      "hard_gates": [
+        0,
+        1
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IR.EG",
+        "cap_name": "Eng. System Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "cap_id": "IR.EG",
+        "cap_name": "Eng. System Integration",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IR.EG",
+        "cap_name": "Eng. System Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1
+        ]
+      }
+    ]
+  },
+  "IC.CC": {
+    "gate": {
+      "cap_id": "IC.CC",
+      "cap_name": "Command & Control",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.CC",
+        "cap_name": "Command & Control",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.CC",
+        "cap_name": "Command & Control",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.CC",
+        "cap_name": "Command & Control",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.AI": {
+    "gate": {
+      "cap_id": "IC.AI",
+      "cap_name": "Artificial Intelligence",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.AI",
+        "cap_name": "Artificial Intelligence",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.AI",
+        "cap_name": "Artificial Intelligence",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.AI",
+        "cap_name": "Artificial Intelligence",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.AV": {
+    "gate": {
+      "cap_id": "UX.AV",
+      "cap_name": "Advanced Visualization",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.AV",
+        "cap_name": "Advanced Visualization",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.AV",
+        "cap_name": "Advanced Visualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.AV",
+        "cap_name": "Advanced Visualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.CI": {
+    "gate": {
+      "cap_id": "UX.CI",
+      "cap_name": "Continuous Intelligence",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.CI",
+        "cap_name": "Continuous Intelligence",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.CI",
+        "cap_name": "Continuous Intelligence",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.CI",
+        "cap_name": "Continuous Intelligence",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "DS.TR": {
+    "gate": {
+      "cap_id": "DS.TR",
+      "cap_name": "Data Transformation",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.TR",
+        "cap_name": "Data Transformation",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.TR",
+        "cap_name": "Data Transformation",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.TR",
+        "cap_name": "Data Transformation",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "DS.RP": {
+    "gate": {
+      "cap_id": "DS.RP",
+      "cap_name": "Digital Twin (DT) Model Repository",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.RP",
+        "cap_name": "Digital Twin (DT) Model Repository",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.RP",
+        "cap_name": "Digital Twin (DT) Model Repository",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.RP",
+        "cap_name": "Digital Twin (DT) Model Repository",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "IR.IO": {
+    "gate": {
+      "cap_id": "IR.IO",
+      "cap_name": "OT/IoT System Integration",
+      "priority": "E",
+      "prerequisites": [
+        "You have credentials/export/API access to the target system",
+        "You can map identifiers between systems (job IDs, part numbers, machine IDs)",
+        "Policy/security allows the integration in production",
+        "You can test the integration with a small sample transaction or data extract"
+      ],
+      "hard_gates": [
+        0,
+        1
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IR.IO",
+        "cap_name": "OT/IoT System Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "cap_id": "IR.IO",
+        "cap_name": "OT/IoT System Integration",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IR.IO",
+        "cap_name": "OT/IoT System Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1
+        ]
+      }
+    ]
+  },
+  "IC.OS": {
+    "gate": {
+      "cap_id": "IC.OS",
+      "cap_name": "Orchestration",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.OS",
+        "cap_name": "Orchestration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.OS",
+        "cap_name": "Orchestration",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.OS",
+        "cap_name": "Orchestration",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.PS": {
+    "gate": {
+      "cap_id": "IC.PS",
+      "cap_name": "Prescriptive Recommendations",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.PS",
+        "cap_name": "Prescriptive Recommendations",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.PS",
+        "cap_name": "Prescriptive Recommendations",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.PS",
+        "cap_name": "Prescriptive Recommendations",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.RM": {
+    "gate": {
+      "cap_id": "UX.RM",
+      "cap_name": "Real-time Monitoring",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.RM",
+        "cap_name": "Real-time Monitoring",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.RM",
+        "cap_name": "Real-time Monitoring",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.RM",
+        "cap_name": "Real-time Monitoring",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.BI": {
+    "gate": {
+      "cap_id": "UX.BI",
+      "cap_name": "Business Intelligence",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.BI",
+        "cap_name": "Business Intelligence",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.BI",
+        "cap_name": "Business Intelligence",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.BI",
+        "cap_name": "Business Intelligence",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "DS.CX": {
+    "gate": {
+      "cap_id": "DS.CX",
+      "cap_name": "Data Contextualization",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.CX",
+        "cap_name": "Data Contextualization",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.CX",
+        "cap_name": "Data Contextualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.CX",
+        "cap_name": "Data Contextualization",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "DS.IR": {
+    "gate": {
+      "cap_id": "DS.IR",
+      "cap_name": "DT Instance Repository",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.IR",
+        "cap_name": "DT Instance Repository",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.IR",
+        "cap_name": "DT Instance Repository",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.IR",
+        "cap_name": "DT Instance Repository",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "IR.DT": {
+    "gate": {
+      "cap_id": "IR.DT",
+      "cap_name": "Digital Twin Integration",
+      "priority": "E",
+      "prerequisites": [
+        "You have credentials/export/API access to the target system",
+        "You can map identifiers between systems (job IDs, part numbers, machine IDs)",
+        "Policy/security allows the integration in production",
+        "You can test the integration with a small sample transaction or data extract"
+      ],
+      "hard_gates": [
+        0,
+        1
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IR.DT",
+        "cap_name": "Digital Twin Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "cap_id": "IR.DT",
+        "cap_name": "Digital Twin Integration",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IR.DT",
+        "cap_name": "Digital Twin Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1
+        ]
+      }
+    ]
+  },
+  "IC.AL": {
+    "gate": {
+      "cap_id": "IC.AL",
+      "cap_name": "Alerts & Notifications",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.AL",
+        "cap_name": "Alerts & Notifications",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.AL",
+        "cap_name": "Alerts & Notifications",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.AL",
+        "cap_name": "Alerts & Notifications",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.FL": {
+    "gate": {
+      "cap_id": "IC.FL",
+      "cap_name": "Federated Learning",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.FL",
+        "cap_name": "Federated Learning",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.FL",
+        "cap_name": "Federated Learning",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.FL",
+        "cap_name": "Federated Learning",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.BR": {
+    "gate": {
+      "cap_id": "IC.BR",
+      "cap_name": "Business Rules",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.BR",
+        "cap_name": "Business Rules",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.BR",
+        "cap_name": "Business Rules",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.BR",
+        "cap_name": "Business Rules",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.ER": {
+    "gate": {
+      "cap_id": "UX.ER",
+      "cap_name": "Entity Relationship Visualization",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.ER",
+        "cap_name": "Entity Relationship Visualization",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.ER",
+        "cap_name": "Entity Relationship Visualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.ER",
+        "cap_name": "Entity Relationship Visualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.BP": {
+    "gate": {
+      "cap_id": "UX.BP",
+      "cap_name": "BPM & Workflow",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.BP",
+        "cap_name": "BPM & Workflow",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.BP",
+        "cap_name": "BPM & Workflow",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.BP",
+        "cap_name": "BPM & Workflow",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "DS.BP": {
+    "gate": {
+      "cap_id": "DS.BP",
+      "cap_name": "Batch Processing",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.BP",
+        "cap_name": "Batch Processing",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.BP",
+        "cap_name": "Batch Processing",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.BP",
+        "cap_name": "Batch Processing",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "DS.DS": {
+    "gate": {
+      "cap_id": "DS.DS",
+      "cap_name": "Domain Specific Data Management",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.DS",
+        "cap_name": "Domain Specific Data Management",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.DS",
+        "cap_name": "Domain Specific Data Management",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.DS",
+        "cap_name": "Domain Specific Data Management",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "IR.CL": {
+    "gate": {
+      "cap_id": "IR.CL",
+      "cap_name": "Collab Platform Integration",
+      "priority": "E",
+      "prerequisites": [
+        "You have credentials/export/API access to the target system",
+        "You can map identifiers between systems (job IDs, part numbers, machine IDs)",
+        "Policy/security allows the integration in production",
+        "You can test the integration with a small sample transaction or data extract"
+      ],
+      "hard_gates": [
+        0,
+        1
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IR.CL",
+        "cap_name": "Collab Platform Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "cap_id": "IR.CL",
+        "cap_name": "Collab Platform Integration",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IR.CL",
+        "cap_name": "Collab Platform Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1
+        ]
+      }
+    ]
+  },
+  "IC.RP": {
+    "gate": {
+      "cap_id": "IC.RP",
+      "cap_name": "Reporting",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.RP",
+        "cap_name": "Reporting",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.RP",
+        "cap_name": "Reporting",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.RP",
+        "cap_name": "Reporting",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.SM": {
+    "gate": {
+      "cap_id": "IC.SM",
+      "cap_name": "Simulation",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.SM",
+        "cap_name": "Simulation",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.SM",
+        "cap_name": "Simulation",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.SM",
+        "cap_name": "Simulation",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.DL": {
+    "gate": {
+      "cap_id": "IC.DL",
+      "cap_name": "Distributed Ledger & Smart Contracts",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.DL",
+        "cap_name": "Distributed Ledger & Smart Contracts",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.DL",
+        "cap_name": "Distributed Ledger & Smart Contracts",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.DL",
+        "cap_name": "Distributed Ledger & Smart Contracts",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.XR": {
+    "gate": {
+      "cap_id": "UX.XR",
+      "cap_name": "Extended Reality (AV/VR/MR)",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.XR",
+        "cap_name": "Extended Reality (AV/VR/MR)",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.XR",
+        "cap_name": "Extended Reality (AV/VR/MR)",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.XR",
+        "cap_name": "Extended Reality (AV/VR/MR)",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.GE": {
+    "gate": {
+      "cap_id": "UX.GE",
+      "cap_name": "Gaming Engine Visualization",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.GE",
+        "cap_name": "Gaming Engine Visualization",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.GE",
+        "cap_name": "Gaming Engine Visualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.GE",
+        "cap_name": "Gaming Engine Visualization",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "DS.RT": {
+    "gate": {
+      "cap_id": "DS.RT",
+      "cap_name": "Real-time Processing",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.RT",
+        "cap_name": "Real-time Processing",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.RT",
+        "cap_name": "Real-time Processing",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.RT",
+        "cap_name": "Real-time Processing",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "DS.SA": {
+    "gate": {
+      "cap_id": "DS.SA",
+      "cap_name": "Data Storage & Archive Services",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.SA",
+        "cap_name": "Data Storage & Archive Services",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.SA",
+        "cap_name": "Data Storage & Archive Services",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.SA",
+        "cap_name": "Data Storage & Archive Services",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "IR.AS": {
+    "gate": {
+      "cap_id": "IR.AS",
+      "cap_name": "API Services",
+      "priority": "E",
+      "prerequisites": [
+        "You have credentials/export/API access to the target system",
+        "You can map identifiers between systems (job IDs, part numbers, machine IDs)",
+        "Policy/security allows the integration in production",
+        "You can test the integration with a small sample transaction or data extract"
+      ],
+      "hard_gates": [
+        0,
+        1
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IR.AS",
+        "cap_name": "API Services",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1
+        ]
+      },
+      {
+        "cap_id": "IR.AS",
+        "cap_name": "API Services",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IR.AS",
+        "cap_name": "API Services",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1
+        ]
+      }
+    ]
+  },
+  "IC.AA": {
+    "gate": {
+      "cap_id": "IC.AA",
+      "cap_name": "Data Analysis & Analytics",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.AA",
+        "cap_name": "Data Analysis & Analytics",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.AA",
+        "cap_name": "Data Analysis & Analytics",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.AA",
+        "cap_name": "Data Analysis & Analytics",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.MA": {
+    "gate": {
+      "cap_id": "IC.MA",
+      "cap_name": "Mathematical Analytics",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.MA",
+        "cap_name": "Mathematical Analytics",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.MA",
+        "cap_name": "Mathematical Analytics",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.MA",
+        "cap_name": "Mathematical Analytics",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "IC.CS": {
+    "gate": {
+      "cap_id": "IC.CS",
+      "cap_name": "Composition",
+      "priority": "E",
+      "prerequisites": [
+        "You have enough data to compute/derive the outputs for this capability",
+        "You can define success criteria/labels for the analytics",
+        "You have a place to run analytics and store results",
+        "You can review generated outputs with a domain owner before using them for decisions"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "IC.CS",
+        "cap_name": "Composition",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "IC.CS",
+        "cap_name": "Composition",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "IC.CS",
+        "cap_name": "Composition",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.GM": {
+    "gate": {
+      "cap_id": "UX.GM",
+      "cap_name": "Gamification",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.GM",
+        "cap_name": "Gamification",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.GM",
+        "cap_name": "Gamification",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.GM",
+        "cap_name": "Gamification",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "UX.3R": {
+    "gate": {
+      "cap_id": "UX.3R",
+      "cap_name": "3D Rendering",
+      "priority": "E",
+      "prerequisites": [
+        "You have a tool to display the results (dashboard/BI/web/SCADA/Excel)",
+        "You know the target user and what decision they will make from the display",
+        "You can define the key measures, refresh rate, and alert thresholds the user needs"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "UX.3R",
+        "cap_name": "3D Rendering",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "UX.3R",
+        "cap_name": "3D Rendering",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "UX.3R",
+        "cap_name": "3D Rendering",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "DS.AS": {
+    "gate": {
+      "cap_id": "DS.AS",
+      "cap_name": "Asynchronous Integration",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.AS",
+        "cap_name": "Asynchronous Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.AS",
+        "cap_name": "Asynchronous Integration",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.AS",
+        "cap_name": "Asynchronous Integration",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "DS.SR": {
+    "gate": {
+      "cap_id": "DS.SR",
+      "cap_name": "Simulation Model Repository",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.SR",
+        "cap_name": "Simulation Model Repository",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.SR",
+        "cap_name": "Simulation Model Repository",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.SR",
+        "cap_name": "Simulation Model Repository",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "MG.DM": {
+    "gate": {
+      "cap_id": "MG.DM",
+      "cap_name": "Device Management",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "MG.DM",
+        "cap_name": "Device Management",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "MG.DM",
+        "cap_name": "Device Management",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "MG.DM",
+        "cap_name": "Device Management",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "MG.EL": {
+    "gate": {
+      "cap_id": "MG.EL",
+      "cap_name": "Event Logging",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "MG.EL",
+        "cap_name": "Event Logging",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "MG.EL",
+        "cap_name": "Event Logging",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "MG.EL",
+        "cap_name": "Event Logging",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "TW.EX": {
+    "gate": {
+      "cap_id": "TW.EX",
+      "cap_name": "Data Encryption",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "TW.EX",
+        "cap_name": "Data Encryption",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "TW.EX",
+        "cap_name": "Data Encryption",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "TW.EX",
+        "cap_name": "Data Encryption",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "TW.SC": {
+    "gate": {
+      "cap_id": "TW.SC",
+      "cap_name": "Security",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "TW.SC",
+        "cap_name": "Security",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "TW.SC",
+        "cap_name": "Security",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "TW.SC",
+        "cap_name": "Security",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "TW.SF": {
+    "gate": {
+      "cap_id": "TW.SF",
+      "cap_name": "Safety",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "TW.SF",
+        "cap_name": "Safety",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "TW.SF",
+        "cap_name": "Safety",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "TW.SF",
+        "cap_name": "Safety",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "TW.RP": {
+    "gate": {
+      "cap_id": "TW.RP",
+      "cap_name": "Responsibility",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "TW.RP",
+        "cap_name": "Responsibility",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "TW.RP",
+        "cap_name": "Responsibility",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "TW.RP",
+        "cap_name": "Responsibility",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "DS.AG": {
+    "gate": {
+      "cap_id": "DS.AG",
+      "cap_name": "Data Aggregation",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.AG",
+        "cap_name": "Data Aggregation",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.AG",
+        "cap_name": "Data Aggregation",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.AG",
+        "cap_name": "Data Aggregation",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "DS.AR": {
+    "gate": {
+      "cap_id": "DS.AR",
+      "cap_name": "AI Model Repository",
+      "priority": "E",
+      "prerequisites": [
+        "You can access the needed source data in a repeatable way (not manual retyping)",
+        "You can move data into a usable store (files/db/historian) consistently",
+        "You can identify assets/jobs with stable IDs to join data later",
+        "You can define the required fields, timestamps, update frequency, and data owner for this capability"
+      ],
+      "hard_gates": [
+        0,
+        1,
+        2
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "DS.AR",
+        "cap_name": "AI Model Repository",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "cap_id": "DS.AR",
+        "cap_name": "AI Model Repository",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "DS.AR",
+        "cap_name": "AI Model Repository",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.25,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2,
+          3
+        ],
+        "missing_hard_gate_indices": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "MG.SM": {
+    "gate": {
+      "cap_id": "MG.SM",
+      "cap_name": "System Monitoring",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "MG.SM",
+        "cap_name": "System Monitoring",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "MG.SM",
+        "cap_name": "System Monitoring",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "MG.SM",
+        "cap_name": "System Monitoring",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "MG.DG": {
+    "gate": {
+      "cap_id": "MG.DG",
+      "cap_name": "Data Governance",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "MG.DG",
+        "cap_name": "Data Governance",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "MG.DG",
+        "cap_name": "Data Governance",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "MG.DG",
+        "cap_name": "Data Governance",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "TW.DS": {
+    "gate": {
+      "cap_id": "TW.DS",
+      "cap_name": "Device Security",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "TW.DS",
+        "cap_name": "Device Security",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "TW.DS",
+        "cap_name": "Device Security",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "TW.DS",
+        "cap_name": "Device Security",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "TW.PR": {
+    "gate": {
+      "cap_id": "TW.PR",
+      "cap_name": "Privacy",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "TW.PR",
+        "cap_name": "Privacy",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "TW.PR",
+        "cap_name": "Privacy",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "TW.PR",
+        "cap_name": "Privacy",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "TW.RL": {
+    "gate": {
+      "cap_id": "TW.RL",
+      "cap_name": "Reliability",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "TW.RL",
+        "cap_name": "Reliability",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "TW.RL",
+        "cap_name": "Reliability",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "TW.RL",
+        "cap_name": "Reliability",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  },
+  "TW.RS": {
+    "gate": {
+      "cap_id": "TW.RS",
+      "cap_name": "Resilience",
+      "priority": "E",
+      "prerequisites": [
+        "You can meet the required governance/security needs for the data/services",
+        "You can monitor and log the pipeline/service health at a basic level",
+        "You can assign an owner to review incidents, exceptions, access, or reliability issues"
+      ],
+      "hard_gates": [
+        0
+      ],
+      "notes": "(fallback)"
+    },
+    "scores": [
+      {
+        "cap_id": "TW.RS",
+        "cap_name": "Resilience",
+        "priority": "E",
+        "feasible_now": false,
+        "readiness_score": 0.0,
+        "have_indices": [],
+        "missing_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": [
+          0
+        ]
+      },
+      {
+        "cap_id": "TW.RS",
+        "cap_name": "Resilience",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 1.0,
+        "have_indices": [
+          0,
+          1,
+          2
+        ],
+        "missing_indices": [],
+        "missing_hard_gate_indices": []
+      },
+      {
+        "cap_id": "TW.RS",
+        "cap_name": "Resilience",
+        "priority": "E",
+        "feasible_now": true,
+        "readiness_score": 0.333,
+        "have_indices": [
+          0
+        ],
+        "missing_indices": [
+          1,
+          2
+        ],
+        "missing_hard_gate_indices": []
+      }
+    ]
+  }
+}

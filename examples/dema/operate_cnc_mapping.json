@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "source_document": "_Operate CNC_ Functional Map to DTC Essential Capabilities.docx",
+  "mappings": [
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Plan Job Execution",
+      "activity": "Review job requirements",
+      "capability_ids": [
+        "DS.ST",
+        "IC.MA"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Plan Job Execution",
+      "activity": "Confirm material and tooling availability",
+      "capability_ids": [
+        "DS.ST",
+        "DS.AG"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Plan Job Execution",
+      "activity": "Select required files for the job",
+      "capability_ids": [
+        "DS.ST",
+        "DS.TR",
+        "IR.ET"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Plan Job Execution",
+      "activity": "Record planned run info",
+      "capability_ids": [
+        "MG.DM",
+        "MG.EL",
+        "DS.ST"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Set Up CNC",
+      "activity": "Load program file to machine",
+      "capability_ids": [
+        "DS.TR",
+        "DS.ST",
+        "TW.SC"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Set Up CNC",
+      "activity": "Set tool offsets",
+      "capability_ids": [
+        "MG.DM",
+        "DS.ST"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Set Up CNC",
+      "activity": "Set work coordinate offsets",
+      "capability_ids": [
+        "MG.DM",
+        "DS.ST"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Set Up CNC",
+      "activity": "Verify machine readiness",
+      "capability_ids": [
+        "IC.MA",
+        "TW.SF"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Execute Machining",
+      "activity": "Start machining cycle",
+      "capability_ids": [
+        "TW.SF",
+        "MG.EL"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Execute Machining",
+      "activity": "Monitor machine status",
+      "capability_ids": [
+        "IC.MA",
+        "DS.AG"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Execute Machining",
+      "activity": "Pause and adjust parameters",
+      "capability_ids": [
+        "MG.DM",
+        "DS.ST"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Execute Machining",
+      "activity": "Record downtime reasons",
+      "capability_ids": [
+        "MG.EL",
+        "DS.ST"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Verify Part Outcome",
+      "activity": "Inspect part against requirements",
+      "capability_ids": [
+        "IC.MA",
+        "DS.ST"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Verify Part Outcome",
+      "activity": "Record inspection results",
+      "capability_ids": [
+        "MG.DM",
+        "MG.EL",
+        "DS.ST"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Verify Part Outcome",
+      "activity": "Decide disposition (accept / rework / scrap)",
+      "capability_ids": [
+        "IC.MA",
+        "TW.PR"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Manage Production Records",
+      "activity": "Store CNC run data",
+      "capability_ids": [
+        "DS.ST",
+        "MG.DM"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Manage Production Records",
+      "activity": "Transfer required records to stakeholders",
+      "capability_ids": [
+        "DS.TR",
+        "UX.RM",
+        "TW.PR"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Manage Production Records",
+      "activity": "Aggregate run and inspection info for reporting",
+      "capability_ids": [
+        "DS.AG",
+        "IR.ET"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Manage Production Records",
+      "activity": "Track where key data came from",
+      "capability_ids": [
+        "MG.EL",
+        "MG.DM"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Control Data Trustworthiness",
+      "activity": "Control access to CNC files and records",
+      "capability_ids": [
+        "TW.SC",
+        "DS.ST"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Control Data Trustworthiness",
+      "activity": "Apply required retention rules",
+      "capability_ids": [
+        "MG.DM",
+        "TW.PR"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    },
+    {
+      "functional_area": "Operate CNC",
+      "subfunctional_area": "Control Data Trustworthiness",
+      "activity": "Maintain basic traceability of records",
+      "capability_ids": [
+        "MG.EL",
+        "TW.SC"
+      ],
+      "rationale": "Association supplied in the Operate CNC Functional Map to DTC Essential Capabilities; relates the activity to capability scope, not proof of readiness."
+    }
+  ]
+}

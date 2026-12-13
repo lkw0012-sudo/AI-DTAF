@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+.venv-build/
+tmp/
+.env
+.env.*
+build/
+dist/
+dtaf_workflow_run_*/
+
+# Local backups and video production files
+backups/
+DTAF_Videos/
+DTAF_Video_Scripts.docx

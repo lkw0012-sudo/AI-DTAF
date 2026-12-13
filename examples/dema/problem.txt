@@ -1,0 +1,1 @@
+We need a digital twin to plan CNC job execution, review job requirements, identify required files, confirm material and tooling availability, and record planned run information. The initial system should represent the production planning data and make gaps in data flow visible before extending into prediction or automation.
